@@ -16,7 +16,7 @@ $(call inherit-product, vendor/omni/config/common.mk)
 $(call inherit-product, device/vivo/2015/device.mk)
 
 PRODUCT_DEVICE := 2015
-PRODUCT_NAME := omni_2015
+PRODUCT_NAME := twrp_2015
 PRODUCT_BRAND := vivo
 PRODUCT_MODEL := vivo 2015
 PRODUCT_MANUFACTURER := vivo

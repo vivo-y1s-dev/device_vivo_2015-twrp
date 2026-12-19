@@ -6,9 +6,9 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/omni_2015.mk
+    $(LOCAL_DIR)/twrp_2015.mk
 
 COMMON_LUNCH_CHOICES := \
-    omni_2015-user \
-    omni_2015-userdebug \
-    omni_2015-eng
+    twrp_2015-user \
+    twrp_2015-userdebug \
+    twrp_2015-eng

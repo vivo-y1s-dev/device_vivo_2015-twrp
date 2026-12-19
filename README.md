@@ -1,4 +1,4 @@
-# Android device tree for vivo Y1s (2015)
+# TWRP tree for vivo Y1s (2015)
 
 ```
 #
